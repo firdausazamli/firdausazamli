@@ -1,13 +1,13 @@
 # Hi, I'm Firdaus 👋
 
-I build the software that small and medium businesses run on: the till at the counter, the stock in the back room, and the invoices that go to the tax office.
+I'm a full-stack developer from Kelantan, Malaysia, mainly working with PHP and Laravel.
 
-I'm a full-stack developer from Kelantan, Malaysia, working mostly in **Laravel**. When Malaysia started rolling out e-invoicing, I went deep into LHDN's MyInvois rules, so I now spend a lot of my time where business software meets the tax system.
+I've been developing business applications since 2024, including POS systems, inventory management and e-invoicing integrations. I also enjoy working with APIs, database design and building applications that can work offline.
 
 ## What I enjoy building
 
 - **Systems that talk to each other:** APIs, access tokens, digital signatures and clear error messages
-- **Databases that still make sense two years later:** clean relations, the right indexes, no surprises
+- **Databases that still make sense two years later:** Database design, query optimization and keeping things maintainable.
 - **Apps that keep working when the Wi-Fi doesn't:** offline first, sync later
 
 ## Tools I reach for
@@ -30,7 +30,7 @@ I'm a full-stack developer from Kelantan, Malaysia, working mostly in **Laravel*
 ## Things I've built
 
 ### 🧾 LHDN MyInvois Gateway
-*The bridge between business software and Malaysia's tax office.*
+*A Laravel API gateway that connects business systems to LHDN MyInvois.*
 
 Client systems send plain invoice data. The gateway turns it into a UBL 2.1 document, signs it with the company's digital certificate and hands it to MyInvois. It handles every document type a business needs, from credit and debit notes to consolidated and self-billed invoices, and it can cancel documents, look up a buyer's TIN and fetch documents back. Each client has its own API key, LHDN tokens are reused until they expire, and every exchange is logged so nothing goes missing.
 
