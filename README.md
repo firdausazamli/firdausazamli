@@ -1,56 +1,55 @@
-# Hi, I'm Muhammad Firdaus
+# Hi, I'm Firdaus 👋
 
-**Full-Stack Developer** from Kelantan, Malaysia. I build business systems with **PHP, Laravel, Livewire, Vue.js and MySQL**, and I specialise in **LHDN MyInvois e-invoicing**.
+I build the software that small and medium businesses run on: the till at the counter, the stock in the back room, and the invoices that go to the tax office.
 
-- 3 years building e-invoicing, point-of-sale and inventory systems at Powershare Sdn. Bhd.
-- Built a REST API gateway that signs and submits e-invoices to LHDN MyInvois
-- Building offline-first mobile apps with Flutter and SQLite that sync with Laravel
+I'm a full-stack developer from Kelantan, Malaysia, working mostly in **Laravel**. When Malaysia started rolling out e-invoicing, I went deep into LHDN's MyInvois rules, so I now spend a lot of my time where business software meets the tax system.
 
-## Tech stack
+## What I enjoy building
 
-| Area | Tools |
-|---|---|
-| Backend | PHP, Laravel, Livewire, REST APIs, Python |
-| Frontend | Vue.js, Inertia.js, TypeScript, JavaScript, Tailwind CSS, Blade |
-| Mobile | Flutter, Dart |
-| Database | MySQL, SQLite |
-| E-invoicing | LHDN MyInvois API, UBL 2.1, XML digital signatures, TIN validation |
-| Testing and tools | Pest, Postman, Git, GitHub, Diagrams.net |
+- **Systems that talk to each other:** APIs, access tokens, digital signatures and clear error messages
+- **Databases that still make sense two years later:** clean relations, the right indexes, no surprises
+- **Apps that keep working when the Wi-Fi doesn't:** offline first, sync later
 
-## Featured projects
+## Tools I reach for
 
-### LHDN MyInvois Gateway
-`Laravel` `Livewire` `MySQL` `UBL 2.1` `Pest` · Work project at Powershare
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=flat-square&logo=livewire&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Pest](https://img.shields.io/badge/Pest-F28D1A?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-A REST API gateway that lets business systems send e-invoices to Malaysia's LHDN MyInvois.
+## Things I've built
 
-- 14 endpoints: invoices, credit and debit notes, consolidated and self-billed invoices, cancellation, TIN lookup and document retrieval
-- Builds UBL 2.1 documents and signs them with the company's digital certificate (RSA-SHA256)
-- Per-client API keys, cached LHDN OAuth access tokens, and a log of every request and response
+### 🧾 LHDN MyInvois Gateway
+*The bridge between business software and Malaysia's tax office.*
 
-### i-Gold System
-`PHP` `MySQL` `LHDN MyInvois` · Work project at Powershare
+Client systems send plain invoice data. The gateway turns it into a UBL 2.1 document, signs it with the company's digital certificate and hands it to MyInvois. It handles every document type a business needs, from credit and debit notes to consolidated and self-billed invoices, and it can cancel documents, look up a buyer's TIN and fetch documents back. Each client has its own API key, LHDN tokens are reused until they expire, and every exchange is logged so nothing goes missing.
 
-A management system for gold and jewellery shops.
+### 💍 i-Gold System
+*The back office for gold and jewellery shops.*
 
-- Inventory, stock take, sales, trade-in, buyback and scrap sales
-- E-invoicing for jewellery, trade-in and self-billed invoices, with TIN lookup
-- A tool that applies one database change to every branch at once
+i-Gold keeps track of a shop's gold and jewellery through stock takes, sales, trade-ins and buybacks, and issues the right e-invoice along the way, including self-billed invoices when the shop buys gold from a customer. One of my favourite parts is a small tool that pushes a single database change to every branch at once.
 
-### MyIdea
-`Laravel` `Inertia.js` `Vue.js` `TypeScript` `Flutter` `SQLite` `Sanctum` `Pest` · Personal project
+### 🗂️ MyIdea
+*My personal planner, on the web and in my pocket.*
 
-A planner for ideas, tasks, milestones, rules and daily routines, with a web app and an Android app.
+A home for ideas, tasks, milestones, personal rules and daily routines. The Android app, built with Flutter and SQLite, works completely offline. When it reconnects it syncs with the Laravel backend, and if the same item changed in both places, the newest edit wins.
 
-- The Flutter app works offline on SQLite and syncs both ways with the Laravel API
-- Handles sync conflicts and deletions on both sides, where the newest edit wins
+> Most of what I've built lives in private repositories because it belongs to my employer and clients, so my contribution graph only shows part of the story.
 
-> Most of my code is in private repositories because it belongs to my employer and clients.
+## Fun fact
 
-## Outside work
+Before e-invoices, there were robots: I was champion (1st place) at a FIRA robotics competition during my diploma.
 
-Champion (1st place) in a FIRA robotics competition during my diploma at Politeknik Sultan Azlan Shah.
+## Let's talk
 
-## Contact
-
-Email: muhammadfirdausbinmohdazamli@gmail.com
+📫 muhammadfirdausbinmohdazamli@gmail.com
