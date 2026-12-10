@@ -1,4 +1,4 @@
-# Hi, I'm Firdaus 👋
+![Hi, I'm Firdaus, a full-stack developer working with PHP and Laravel in Kelantan, Malaysia](./assets/banner.svg)
 
 I'm a full-stack developer from Kelantan, Malaysia, mainly working with PHP and Laravel.
 
@@ -7,7 +7,7 @@ I've been developing business applications since 2024, including POS systems, in
 ## What I enjoy building
 
 - **Systems that talk to each other:** APIs, access tokens, digital signatures and clear error messages
-- **Databases that still make sense two years later:** Database design, query optimization and keeping things maintainable.
+- **Databases that still make sense two years later:** schema design, query optimisation and keeping things maintainable
 - **Apps that keep working when the Wi-Fi doesn't:** offline first, sync later
 
 ## Tools I reach for
@@ -31,6 +31,8 @@ I've been developing business applications since 2024, including POS systems, in
 
 ### 🧾 LHDN MyInvois Gateway
 *A Laravel API gateway that connects business systems to LHDN MyInvois.*
+
+![Animated diagram: your system sends invoice data to the gateway, which builds a UBL 2.1 document, signs it and submits it to LHDN MyInvois, then the validation result comes back to your system](./assets/gateway-flow.svg)
 
 Client systems send plain invoice data. The gateway turns it into a UBL 2.1 document, signs it with the company's digital certificate and hands it to MyInvois. It handles every document type a business needs, from credit and debit notes to consolidated and self-billed invoices, and it can cancel documents, look up a buyer's TIN and fetch documents back. Each client has its own API key, LHDN tokens are reused until they expire, and every exchange is logged so nothing goes missing.
 
